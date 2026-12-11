@@ -1,0 +1,17 @@
+{
+  "name": "GramShiksha Rural Attendance System",
+  "short_name": "GramShiksha",
+  "description": "Offline-first Automated Attendance System for Rural Schools (SIH25012)",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#15803d",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
